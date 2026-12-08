@@ -83,6 +83,13 @@
 
 ![2C04_OAM_buf](/BreakingNESWiki/imgstore/ppu/rgb/2C04_OAM_buf.jpg)
 
+## VRAM_BUS_CONTROL
+
+Сигнал XRB имеет упрощенную логику, так как палитра в RGB версии не читается.
+
+<img width="498" height="369" alt="rgb_xrb" src="https://github.com/user-attachments/assets/fa1f0f67-2671-498e-8a25-18d11276d868" />
+
+
 ## Video Out
 
 ![RGB_VIDEO_OUT](/BreakingNESWiki/imgstore/ppu/rgb/RGB_VIDEO_OUT.png)
