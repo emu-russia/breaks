@@ -53,6 +53,8 @@
 
 ## CRAM
 
+Так как палитра в RGB версии не читается, то соответственно интерфейс CRAM был немного упрощен
+
 ![COLOR_RAM](/BreakingNESWiki/imgstore/ppu/rgb/COLOR_RAM.png)
 
 ![COLOR_IO_RGB](/BreakingNESWiki/imgstore/ppu/rgb/COLOR_IO_RGB.png)
