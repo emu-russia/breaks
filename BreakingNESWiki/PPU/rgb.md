@@ -61,6 +61,8 @@
 
 ## REG_SELECT
 
+Также интерфейс ОАМ стал немного проще из-за отключенного чтения ОАМ
+
 ![REG_SELECT](/BreakingNESWiki/imgstore/ppu/rgb/REG_SELECT.png)
 
 ## CONTROL_REGS
