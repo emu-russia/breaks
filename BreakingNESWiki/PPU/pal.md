@@ -11,7 +11,8 @@
 
 <img width="658" height="1301" alt="fsm_OAM_ref" src="https://github.com/user-attachments/assets/668507fb-c0b7-41da-bd5e-de11c9ee0126" />
 
-![EvenOdd_PAL](/BreakingNESWiki/imgstore/ppu/pal/EvenOdd_PAL.png)
+<img width="796" height="267" alt="fsm_OAM_ref_log" src="https://github.com/user-attachments/assets/33652d9e-c385-43d4-826b-138228fbd0db" />
+
 
 Немного другая логика для очистки счетчиков H/V:
 
