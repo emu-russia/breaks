@@ -9,7 +9,7 @@
 Схема EVEN/ODD в чипах PAL отсуствует, на ее месте находится схема OAM Refresh (расположена справа от V PLA). Выход схемы уходит в спрайтовую логику, для управления счетчиком ОАМ, чтобы 
 в промежутки между отключением рендера и прерыванием обновлять значения, тем самым предотвратить возможную деградацию значений ОАМ:
 
-![fsm_even_odd](/BreakingNESWiki/imgstore/ppu/pal/fsm_even_odd.png)
+<img width="658" height="1301" alt="fsm_OAM_ref" src="https://github.com/user-attachments/assets/668507fb-c0b7-41da-bd5e-de11c9ee0126" />
 
 ![EvenOdd_PAL](/BreakingNESWiki/imgstore/ppu/pal/EvenOdd_PAL.png)
 
