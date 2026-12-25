@@ -53,11 +53,16 @@
 
 ## CRAM
 
+Так как палитра в RGB версии не читается, то соответственно интерфейс CRAM был немного упрощен
+
 ![COLOR_RAM](/BreakingNESWiki/imgstore/ppu/rgb/COLOR_RAM.png)
 
 ![COLOR_IO_RGB](/BreakingNESWiki/imgstore/ppu/rgb/COLOR_IO_RGB.png)
 
 ## REG_SELECT
+
+Также интерфейс ОАМ стал немного проще из-за отключенного чтения ОАМ.
+В декодере регистров присуствует линия R4, однако она никуда не подключена
 
 ![REG_SELECT](/BreakingNESWiki/imgstore/ppu/rgb/REG_SELECT.png)
 
@@ -82,6 +87,13 @@
 ## OAM_BIT
 
 ![2C04_OAM_buf](/BreakingNESWiki/imgstore/ppu/rgb/2C04_OAM_buf.jpg)
+
+## VRAM_BUS_CONTROL
+
+Сигнал XRB имеет упрощенную логику, так как палитра в RGB версии не читается.
+
+<img width="498" height="369" alt="rgb_xrb" src="https://github.com/user-attachments/assets/fa1f0f67-2671-498e-8a25-18d11276d868" />
+
 
 ## Video Out
 
